@@ -1,0 +1,27 @@
+$ python tests/verify_bai1.py --input orders.csv --output-dir outputs
+{
+  "excluded_records": 30,
+  "exclusion_counts": {
+    "CURRENCY": 1,
+    "DUPLICATE": 5,
+    "MISSING_AMOUNT": 1,
+    "NEGATIVE_AMOUNT": 1,
+    "STATUS": 22
+  },
+  "input_records": 50,
+  "raw_amount_sum_mixed_currencies": 22120142,
+  "revenue_by_customer": {
+    "C01": 1780000,
+    "C02": 1940000,
+    "C03": 1540000,
+    "C04": 960000,
+    "C05": 860000,
+    "C06": 980000,
+    "C07": 2086100
+  },
+  "revenue_vnd": 10146100,
+  "status": "PASS",
+  "valid_orders": 20
+}
+
+EXIT_CODE=0

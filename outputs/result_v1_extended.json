@@ -1,0 +1,224 @@
+[
+  {
+    "id": "BOUNDARY-0",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 30000
+  },
+  {
+    "id": "BOOL-SUBTOTAL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-1",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 30001
+  },
+  {
+    "id": "FLOAT-SHIPPING",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-419999",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 449999
+  },
+  {
+    "id": "STRING-SUBTOTAL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-420000",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 450000
+  },
+  {
+    "id": "NEGATIVE-SUBTOTAL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-420001",
+    "automatic_discount": 37800,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 412201
+  },
+  {
+    "id": "OVER-LIMIT",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-500000",
+    "automatic_discount": 45000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 485000
+  },
+  {
+    "id": "MISSING-VOUCHER",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-664999",
+    "automatic_discount": 59849,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 635150
+  },
+  {
+    "id": "NULL-SHIPPING",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-665000",
+    "automatic_discount": 59850,
+    "voucher_discount": 46550,
+    "shipping": 30000,
+    "total": 588600
+  },
+  {
+    "id": "VOUCHER-INTEGER",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-665001",
+    "automatic_discount": 59850,
+    "voucher_discount": 46550,
+    "shipping": 30000,
+    "total": 588601
+  },
+  {
+    "id": "VOUCHER-STRING",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-777777",
+    "automatic_discount": 69999,
+    "voucher_discount": 54445,
+    "shipping": 30000,
+    "total": 683333
+  },
+  {
+    "id": "MISSING-SUBTOTAL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "BOUNDARY-777778",
+    "automatic_discount": 70000,
+    "voucher_discount": 54444,
+    "shipping": 30000,
+    "total": 683334
+  },
+  {
+    "id": "BOUNDARY-862499",
+    "automatic_discount": 70000,
+    "voucher_discount": 67999,
+    "shipping": 30000,
+    "total": 754500
+  },
+  {
+    "id": "BOUNDARY-862500",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 30000,
+    "total": 754500
+  },
+  {
+    "id": "BOUNDARY-862501",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 30000,
+    "total": 754501
+  },
+  {
+    "id": "BOUNDARY-929999",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 30000,
+    "total": 821999
+  },
+  {
+    "id": "BOUNDARY-930000",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 0,
+    "total": 792000
+  },
+  {
+    "id": "BOUNDARY-930001",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 0,
+    "total": 792001
+  },
+  {
+    "id": "BOUNDARY-1000000",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 0,
+    "total": 862000
+  },
+  {
+    "id": "BOUNDARY-1000000000",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 0,
+    "total": 999862000
+  },
+  {
+    "id": "NO-VOUCHER",
+    "automatic_discount": 59850,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 635150
+  },
+  {
+    "id": "ZERO-SHIPPING",
+    "automatic_discount": 59850,
+    "voucher_discount": 46550,
+    "shipping": 0,
+    "total": 558600
+  },
+  {
+    "id": "SHIPPING-EXCLUDED",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 1000000000,
+    "total": 1000420000
+  },
+  {
+    "id": "SHIPPING-NOT-FREE",
+    "automatic_discount": 70000,
+    "voucher_discount": 68000,
+    "shipping": 100000,
+    "total": 862000
+  },
+  {
+    "id": "FLOOR",
+    "automatic_discount": 59851,
+    "voucher_discount": 46552,
+    "shipping": 30000,
+    "total": 588616
+  },
+  {
+    "id": "MAX-SHIPPING",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 1000000000,
+    "total": 1000000000
+  },
+  {
+    "id": "EXTRA-FIELD",
+    "automatic_discount": 45000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 485000
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": -1,
+    "id": "BAD-ELIGIBLE-0"
+  },
+  {
+    "id": "BOUNDARY-0",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 0
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 1000001,
+    "id": "BAD-ELIGIBLE-1"
+  },
+  {
+    "id": "BOUNDARY-1",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 420000
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": true,
+    "id": "BAD-ELIGIBLE-2"
+  },
+  {
+    "id": "BOUNDARY-2",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 420001
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": false,
+    "id": "BAD-ELIGIBLE-3"
+  },
+  {
+    "id": "BOUNDARY-3",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 500000
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": "700000",
+    "id": "BAD-ELIGIBLE-4"
+  },
+  {
+    "id": "BOUNDARY-4",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 664999
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": "",
+    "id": "BAD-ELIGIBLE-5"
+  },
+  {
+    "id": "BOUNDARY-5",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 665000
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 700000.0,
+    "id": "BAD-ELIGIBLE-6"
+  },
+  {
+    "id": "BOUNDARY-6",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 700000
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 1.5,
+    "id": "BAD-ELIGIBLE-7"
+  },
+  {
+    "id": "BOUNDARY-7",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 777777
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": null,
+    "id": "BAD-ELIGIBLE-8"
+  },
+  {
+    "id": "BOUNDARY-8",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 777778
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": [],
+    "id": "BAD-ELIGIBLE-9"
+  },
+  {
+    "id": "BOUNDARY-9",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 862499
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": {},
+    "id": "BAD-ELIGIBLE-10"
+  },
+  {
+    "id": "BOUNDARY-10",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 862500
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "id": "MISSING-ELIGIBLE"
+  },
+  {
+    "id": "BOUNDARY-11",
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 1000000
+  },
+  {
+    "subtotal": "1000000",
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 700000,
+    "id": "BAD-SUBTOTAL"
+  },
+  {
+    "id": "BOUNDARY-12",
+    "subtotal": 900000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 700000
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": true,
+    "voucher": true,
+    "eligible": 700000,
+    "id": "BAD-SHIPPING"
+  },
+  {
+    "id": "BOUNDARY-13",
+    "subtotal": 929999,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 0
+  },
+  {
+    "id": "BOUNDARY-14",
+    "subtotal": 930000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 0
+  },
+  {
+    "id": "BOUNDARY-15",
+    "subtotal": 930001,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 0
+  },
+  {
+    "id": "BOUNDARY-16",
+    "subtotal": 1000000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 1000000000
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 419999,
+    "id": "AUTO-BELOW"
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 665001,
+    "id": "VOUCHER-ABOVE"
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 862501,
+    "id": "VOUCHER-CAP-ABOVE"
+  },
+  {
+    "subtotal": 1,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 1,
+    "id": "ONE"
+  },
+  {
+    "subtotal": 0,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 0,
+    "id": "ZERO"
+  },
+  {
+    "subtotal": 665000,
+    "shipping": 0,
+    "voucher": true,
+    "eligible": 665000,
+    "id": "FULL-ZERO-SHIPPING"
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": false,
+    "eligible": 700000,
+    "id": "VOUCHER-FALSE"
+  },
+  {
+    "subtotal": 420000,
+    "shipping": 1000000000,
+    "voucher": true,
+    "eligible": 420000,
+    "id": "MAX-SHIPPING"
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 100000,
+    "id": "LOW-ELIGIBLE-FREE-SHIPPING"
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": true,
+    "eligible": 665019,
+    "id": "FLOOR",
+    "note": "ignored"
+  },
+  {
+    "subtotal": 1000000,
+    "shipping": 30000,
+    "voucher": 1,
+    "eligible": 700000,
+    "id": "BAD-VOUCHER"
+  }
+]
